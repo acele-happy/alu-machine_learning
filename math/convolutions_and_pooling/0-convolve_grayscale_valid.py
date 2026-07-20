@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Performs a valid convolution on grayscale images."""
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import numpy as np
 
 
